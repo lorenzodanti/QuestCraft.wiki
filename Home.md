@@ -9,7 +9,7 @@ Il gioco offre un'esperienza di esplorazione a griglia 5x5 combinata con un sist
 ## 1. Meccaniche di Gioco
 
 - **Mappa Esplorabile (5x5):** La mappa presenta un posizionamento dinamico di nemici e risorse. L'Eroe parte sempre dalla casella iniziale `(0,0)` in alto a sinistra, mentre l'obiettivo finale (la Meta/Tesoro) è posizionato nell'angolo opposto `(4,4)` in basso a destra.
-- **Sistema di Combattimento Modal a Turni:** Quando l'Eroe incontra un mostro sulla mappa, si apre una finestra modale di combattimento. Il giocatore può scegliere tatticamente tra due azioni ad ogni turno:
+- **Sistema di Combattimento Modale in Tempo Reale:** Quando l'Eroe incontra un mostro sulla mappa, si apre una finestra modale dedicata che mostra le barre della vita dinamiche di entrambi i combattenti. Il nemico attacca automaticamente a intervalli regolari (ogni 1,5 secondi), costringendo il giocatore a reagire rapidamente scegliendo tra due azioni:
   - **Attaccare:** Infligge danni basati sul potere d'attacco dell'Eroe.
   - **Difendersi:** Riduce del 50% il danno subito dal prossimo attacco del nemico.
 - **Varietà di Nemici:** Il dungeon è popolato da diverse tipologie di mostri creati tramite Factory Pattern:
