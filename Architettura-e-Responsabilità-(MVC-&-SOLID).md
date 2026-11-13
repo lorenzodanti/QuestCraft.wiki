@@ -28,7 +28,7 @@ La struttura del progetto si articola nei tre componenti principali dell'archite
   - **Menu Principale:** Schermata d'avvio per l'inserimento con validazione del nome dell'Eroe e l'accesso alla classifica.
   - **Griglia di Gioco (GridPane):** Rappresentazione grafica 5x5 dinamica con rendering condizionale di icone PNG trasparenti (`player.png`, `goblin.png`, `orco.png`, `dragon.png`, `winner.png`).
   - **Pannello Laterale (VBox):** Barra della salute (`ProgressBar`), statistiche dell'Eroe, pulsante interattivo dell'inventario pozioni e registro log.
-  - **Finestra Modal di Combattimento (Stage Modale):** Interfaccia popup dedicata agli scontri a turni con opzioni per Attaccare o Difendersi.
+  - **Finestra Modal di Combattimento (Stage Modale):** Interfaccia popup dedicata agli scontri in tempo reale con barre della vita dinamiche, attacchi automatici del nemico e opzioni per Attaccare o Difendersi.
   - **Dialoghi di Fine Gioco & Classifica:** Finestre modali per la gestione della vittoria/sconfitta e per la consultazione della tabella punteggi.
 
 ### 🎮 Controller (`controller.GameController`)
