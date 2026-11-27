@@ -1,6 +1,6 @@
 # ⚔️ QuestCraft - Wiki del Progetto
 
-**QuestCraft** è un videogioco RPG a griglia 2D sviluppato in Java e JavaFX per il corso di *Metodologie di Programmazione e Gestione del Codice (MPGC)* presso l'Università di Camerino (UNICAM). 
+**QuestCraft** è un videogioco RPG a griglia 2D sviluppato in Java e JavaFX per il corso di *Modellazione e Gestione della Conoscenza (MGDC)* presso l'Università di Camerino (UNICAM). 
 
 Il gioco offre un'esperienza di esplorazione a griglia 5x5 combinata con un sistema di combattimento tattico in tempo reale. Lo scopo del giocatore è guidare l'Eroe attraverso le insidie del dungeon, reagendo rapidamente agli attacchi continui di mostri dalle caratteristiche uniche e gestendo le proprie risorse di cura per raggiungere la casella di vittoria e conquistare il punteggio migliore in classifica.
 
